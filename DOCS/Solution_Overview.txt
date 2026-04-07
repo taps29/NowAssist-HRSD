@@ -1,0 +1,32 @@
+# Solution Overview
+
+## Introduction
+This project implements an enterprise-grade **ServiceNow HR Service Delivery (HRSD)** solution designed to modernize HR operations through automation, standardization, and self-service capabilities.
+
+## Scope
+The implementation covers:
+- HR Case Management
+- HR Service Catalog
+- Lifecycle Events (Onboarding, Offboarding)
+- Workflow Automation using Flow Designer
+- Knowledge Management integration
+
+## Objectives
+- Centralize HR service delivery
+- Automate employee lifecycle processes
+- Improve HR request turnaround time
+- Ensure secure handling of employee data
+- Enable employee self-service
+
+## High-Level Design
+The solution leverages ServiceNow’s HRSD module to:
+- Capture employee requests via HR catalog
+- Route cases to appropriate HR teams
+- Automate workflows and approvals
+- Provide knowledge-based resolutions
+
+## Key Benefits
+- Reduced manual HR workload
+- Improved service consistency
+- Enhanced employee experience
+- Scalable HR operations model

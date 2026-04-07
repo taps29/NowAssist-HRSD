@@ -1,0 +1,40 @@
+# Process Flows
+
+## 1. HR Case Management Flow
+1. Employee submits HR request
+2. Case is created in the system
+3. Case is categorized and assigned
+4. HR agent processes the request
+5. Case is resolved and closed
+
+## 2. Onboarding Lifecycle Flow
+1. New employee record is created
+2. Lifecycle event is triggered
+3. Tasks are generated:
+   - IT setup
+   - Documentation
+   - Orientation scheduling
+4. Tasks are completed by respective teams
+5. Lifecycle event is marked complete
+
+## 3. Offboarding Lifecycle Flow
+1. Employee exit is initiated
+2. Offboarding event triggers tasks:
+   - Asset recovery
+   - Access revocation
+   - Final settlements
+3. Tasks are tracked and completed
+4. Process is closed
+
+## 4. HR Service Request Flow
+1. Employee selects HR service from catalog
+2. Request is submitted
+3. Workflow is triggered
+4. Approvals (if required) are processed
+5. Request is fulfilled
+
+## Automation Highlights
+- Auto-assignment of cases
+- Automated notifications
+- Approval workflows
+- Task orchestration across departments

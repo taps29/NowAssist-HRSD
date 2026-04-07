@@ -1,0 +1,34 @@
+# Configuration Details
+
+## HR Case Management
+- Configured HR case tables and categories
+- Defined assignment groups and routing logic
+- Implemented SLA policies
+
+## HR Services
+- Created HR service catalog items
+- Linked services with knowledge articles
+- Configured request forms and variables
+
+## Lifecycle Events
+- Designed onboarding and offboarding workflows
+- Configured activity sets and tasks
+- Automated task assignments
+
+## Flow Designer
+- Built flows for:
+  - Case creation
+  - Approvals
+  - Notifications
+- Integrated triggers based on HR events
+
+## Knowledge Management
+- Created HR knowledge base
+- Added articles for common HR queries
+- Linked articles to HR services
+
+## Access Control
+- Implemented ACLs for:
+  - HR agents
+  - Employees
+- Restricted access to sensitive records

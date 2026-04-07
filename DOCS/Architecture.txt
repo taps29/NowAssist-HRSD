@@ -1,0 +1,38 @@
+# Architecture
+
+## Overview
+The architecture follows a modular and scalable design leveraging native ServiceNow components.
+
+## Components
+
+### 1. HR Service Portal
+- Entry point for employee requests
+- Provides access to HR services and knowledge articles
+
+### 2. HR Case Management
+- Centralized system for managing HR requests
+- Categorization and assignment rules implemented
+
+### 3. Lifecycle Events Engine
+- Automates employee journeys (onboarding/offboarding)
+- Generates tasks across departments
+
+### 4. Flow Designer
+- Handles workflow automation
+- Manages approvals, notifications, and task routing
+
+### 5. Knowledge Base
+- Stores HR policies and FAQs
+- Linked with HR services for self-service
+
+## Data Flow
+1. Employee submits request via portal
+2. HR case is created
+3. Workflow is triggered via Flow Designer
+4. Tasks and approvals are generated
+5. Case is resolved and closed
+
+## Security Model
+- Role-based access control (ACLs)
+- Separation of sensitive HR data
+- Controlled visibility for HR agents
